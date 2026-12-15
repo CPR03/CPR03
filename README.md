@@ -65,6 +65,9 @@ Lead Software Engineer who builds production AI platforms. I led engineering for
   <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,django,laravel,dotnet" height="40" alt="backend"/>
   <img src="https://img.shields.io/badge/NATS-27AAE1?style=for-the-badge&logo=natsdotio&logoColor=white" height="40" alt="NATS"/>
   <img src="https://img.shields.io/badge/CodeIgniter-EF4223?style=for-the-badge&logo=codeIgniter&logoColor=white" height="40" alt="CodeIgniter"/>
+  <img src="https://img.shields.io/badge/Fastify-000000?style=for-the-badge&logo=fastify&logoColor=white" height="40" alt="Fastify"/>
+  <img src="https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white" height="40" alt="Zod"/>
+  <img src="https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white" height="40" alt="Socket.IO"/>
 </div>
 
 ### Frontend
@@ -72,6 +75,8 @@ Lead Software Engineer who builds production AI platforms. I led engineering for
   <img src="https://skillicons.dev/icons?i=react,nextjs,svelte,vue,nuxtjs,html,css,tailwind" height="40" alt="frontend"/>
   <img src="https://img.shields.io/badge/SvelteKit-FF3E00?style=for-the-badge&logo=svelte&logoColor=white" height="40" alt="SvelteKit"/>
   <img src="https://img.shields.io/badge/shadcn/ui-000000?style=for-the-badge&logo=shadcnui&logoColor=white" height="40" alt="shadcn/ui"/>
+  <img src="https://img.shields.io/badge/TanStack%20Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white" height="40" alt="TanStack Query"/>
+  <img src="https://img.shields.io/badge/Radix%20UI-161618?style=for-the-badge&logo=radixui&logoColor=white" height="40" alt="Radix UI"/>
 </div>
 
 ### UI Libraries
@@ -95,12 +100,17 @@ Lead Software Engineer who builds production AI platforms. I led engineering for
   <img src="https://img.shields.io/badge/Drizzle-C5F74F?style=for-the-badge&logo=drizzle&logoColor=black" height="40" alt="Drizzle"/>
   <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white" height="40" alt="SQLAlchemy"/>
   <img src="https://img.shields.io/badge/MongoDB%20Atlas-4ea94b?style=for-the-badge&logo=mongodb&logoColor=white" height="40" alt="MongoDB Atlas"/>
+  <img src="https://img.shields.io/badge/pgvector-336791?style=for-the-badge&logo=postgresql&logoColor=white" height="40" alt="pgvector"/>
+  <img src="https://img.shields.io/badge/Typesense-D52E63?style=for-the-badge&logo=typesense&logoColor=white" height="40" alt="Typesense"/>
 </div>
 
 ### Cloud & DevOps
 <div align="left">
   <img src="https://skillicons.dev/icons?i=aws,docker,cloudflare,githubactions,vercel" height="40" alt="cloud and devops"/>
   <img src="https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white" height="40" alt="Railway"/>
+  <img src="https://img.shields.io/badge/S3%20%2F%20MinIO-C72E49?style=for-the-badge&logo=minio&logoColor=white" height="40" alt="S3 %2F MinIO"/>
+  <img src="https://img.shields.io/badge/Turborepo-EF4444?style=for-the-badge&logo=turborepo&logoColor=white" height="40" alt="Turborepo"/>
+  <img src="https://img.shields.io/badge/pnpm-F69220?style=for-the-badge&logo=pnpm&logoColor=white" height="40" alt="pnpm"/>
 </div>
 
 ### Payments & Business Integrations
@@ -108,6 +118,19 @@ Lead Software Engineer who builds production AI platforms. I led engineering for
   <img src="https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white" height="40" alt="Stripe"/>
   <img src="https://img.shields.io/badge/QuickBooks-2CA01C?style=for-the-badge&logo=quickbooks&logoColor=white" height="40" alt="QuickBooks"/>
   <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" height="40" alt="n8n"/>
+  <img src="https://img.shields.io/badge/FusionAuth-000000?style=for-the-badge&logo=fusionauth&logoColor=white" height="40" alt="FusionAuth"/>
+  <img src="https://img.shields.io/badge/Resend-000000?style=for-the-badge&logo=resend&logoColor=white" height="40" alt="Resend"/>
+  <img src="https://img.shields.io/badge/Google%20Maps-4285F4?style=for-the-badge&logo=googlemaps&logoColor=white" height="40" alt="Google Maps"/>
+  <img src="https://img.shields.io/badge/Samsara-0384FF?style=for-the-badge&logo=samsara&logoColor=white" height="40" alt="Samsara"/>
+</div>
+
+### Testing
+<div align="left">
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" height="40" alt="Playwright"/>
+  <img src="https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white" height="40" alt="Jest"/>
+  <img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" height="40" alt="Vitest"/>
+  <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" height="40" alt="Pytest"/>
+  <img src="https://img.shields.io/badge/Storybook-FF4785?style=for-the-badge&logo=storybook&logoColor=white" height="40" alt="Storybook"/>
 </div>
 
 ### AI-Assisted Development
