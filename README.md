@@ -1,22 +1,12 @@
-`<div class="developer">`
-# Christian Rosales ("CPR") 
-`</div>`
-
 <div align="center">
-  
-<div style="display: flex; align-items: center; gap: 10px; justify-content: center;">
-  <a href="https://www.linkedin.com/in/cpr03/" style="text-decoration: none;">
-    <img src="https://skillicons.dev/icons?i=linkedin" alt="linkedin"/>
-  </a>
-  &nbsp
-  &nbsp
-  <a href="mailto:christianpaulr.rosales@gmail.com" style="text-decoration: none;">
-    <img src="https://skillicons.dev/icons?i=gmail" alt="gmail"/>
-  </a>
-  <!-- <a href="https://instagram.com/sssipr" style="text-decoration: none;">
-    <img src="https://skillicons.dev/icons?i=instagram" alt="instagram"/>
-  </a> -->
-</div>
+
+# Christian Rosales
+
+**Lead Software Engineer · AI Agents · Full-Stack · Philippines (Remote)**
+
+<a href="https://www.linkedin.com/in/cpr03/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:christianpaulr.rosales@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<img src="https://img.shields.io/badge/Open%20to%20work-22C55E?style=for-the-badge" alt="Open to work"/>
 
 </div>
 
