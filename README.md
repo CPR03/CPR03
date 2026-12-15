@@ -27,89 +27,111 @@ Lead Software Engineer who builds production AI platforms. I led engineering for
 
 ## 🚀 What I've Built
 
-**WrenchEngine** (2025 – 2026), Lead Software Engineer
+**WrenchEngine** · AFS (Accelerated Fleet Services) / ServiceBay · Remote
+
+*Lead Software Engineer (Apr 2026 – Dec 2026)*
 - Led a distributed team across 4 production codebases: a TypeScript/Node.js API and Next.js web app, a Python/FastAPI multi-agent AI service, and 2 React Native mobile apps (technician and customer) submitted to the App Store and Google Play.
-- Built multi-agent voice AI: a real-time voice copilot for dispatchers, an after-hours AI dispatcher, and a call-transcription pipeline that drafts service orders as the caller speaks.
 - Cut AI cost per call by ~60% while improving output quality.
 - Secured multi-brand shop groups in one account with data isolation enforced in PostgreSQL row-level security.
 - Shipped the billing flow end to end: estimate approval, invoicing, Stripe Connect payments and QuickBooks Online sync.
-- Built AI browser automation (browser-use) that creates customers and service orders in a third-party shop system.
 - Ran an AI-assisted development workflow (parallel Claude Code agents, independent Codex review, CI gates, 900+ live end-to-end tests) that helped the team merge ~4,750 pull requests in a year.
+
+*Mid-Level AI Software Engineer (Sept 2025 – Apr 2026)*
+- Built a multi-agent voice assistant (3 agents, 16+ tools, 74 endpoints; Python, FastAPI, OpenAI Agents SDK) that gives technicians hands-free answers by voice, text and photo.
+- Automated service-order intake during live calls with real-time transcription and entity extraction (Twilio, GPT-4o Realtime, WebSocket).
+- Built AI browser automation (browser-use + GPT-4o-mini) that creates customers and service orders in a third-party shop system across 7 workflows.
+- Shipped 24 production features in 6 months and mentored 2 junior developers.
 
 **Prismara QMS** (2024 – 2025), Lead Developer
 - Led 4 developers to deliver 25+ modules for a university-adopted quality management system with generative AI, used by 30+ auditors across 6 roles.
 
 ## 🛠️ Tech Stack
 
-### Agent Frameworks & Orchestration
+### AI Agents & LLMs
 <div align="left">
+  <img src="https://img.shields.io/badge/OpenAI%20Agents-ffffff?style=for-the-badge&logo=openai-gym&logoColor=000000" height="40" alt="OpenAI Agents"/>
+  <img src="https://img.shields.io/badge/OpenAI%20Realtime-412991?style=for-the-badge&logo=openai&logoColor=white" height="40" alt="OpenAI Realtime"/>
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" height="40" alt="Claude"/>
   <img src="https://img.shields.io/badge/LangChain-0A0A0A?style=for-the-badge&logo=chainlink&logoColor=white" height="40" alt="LangChain"/>
   <img src="https://img.shields.io/badge/LangGraph-1F2937?style=for-the-badge&logo=graphql&logoColor=white" height="40" alt="LangGraph"/>
-  <img src="https://img.shields.io/badge/OpenAI%20Agents-ffffff?style=for-the-badge&logo=openai-gym&logoColor=000000" height="40" />
   <img src="https://img.shields.io/badge/browser--use-111827?style=for-the-badge&logo=googlechrome&logoColor=white" height="40" alt="browser-use"/>
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" height="40" alt="Claude"/>
-  <img src="https://img.shields.io/badge/OpenAI%20Realtime-412991?style=for-the-badge&logo=openai&logoColor=white" height="40" alt="OpenAI Realtime"/>
 </div>
 
-
-### Automation, Voice & Integrations
+### Voice & Telephony
 <div align="left">
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" height="40" alt="n8n"/>
-  <img src="https://img.shields.io/badge/Retell-0F172A?style=for-the-badge&logo=googleassistant&logoColor=white" height="40" alt="Retell AI"/>
-  <img src="https://img.shields.io/badge/Deepgram-0A2540?style=for-the-badge&logo=deepgram&logoColor=white" height="40" alt="Deepgram"/>
   <img src="https://img.shields.io/badge/Vapi-111827?style=for-the-badge&logo=googleassistant&logoColor=white" height="40" alt="Vapi"/>
   <img src="https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=twilio&logoColor=white" height="40" alt="Twilio"/>
+  <img src="https://img.shields.io/badge/Retell-0F172A?style=for-the-badge&logo=googleassistant&logoColor=white" height="40" alt="Retell"/>
+  <img src="https://img.shields.io/badge/Deepgram-0A2540?style=for-the-badge&logo=deepgram&logoColor=white" height="40" alt="Deepgram"/>
+</div>
+
+### Languages
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=ts,js,python,java,c,cs" height="40" alt="languages"/>
+</div>
+
+### Backend
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,django,laravel,dotnet" height="40" alt="backend"/>
+  <img src="https://img.shields.io/badge/NATS-27AAE1?style=for-the-badge&logo=natsdotio&logoColor=white" height="40" alt="NATS"/>
+  <img src="https://img.shields.io/badge/CodeIgniter-EF4223?style=for-the-badge&logo=codeIgniter&logoColor=white" height="40" alt="CodeIgniter"/>
+</div>
+
+### Frontend
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,svelte,vue,nuxtjs,html,css,tailwind" height="40" alt="frontend"/>
+  <img src="https://img.shields.io/badge/SvelteKit-FF3E00?style=for-the-badge&logo=svelte&logoColor=white" height="40" alt="SvelteKit"/>
+  <img src="https://img.shields.io/badge/shadcn/ui-000000?style=for-the-badge&logo=shadcnui&logoColor=white" height="40" alt="shadcn/ui"/>
+</div>
+
+### UI Libraries
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=bootstrap,qt" height="40" alt="ui libraries"/>
+  <img src="https://img.shields.io/badge/NativeWind-38BDF8?style=for-the-badge&logo=tailwindcss&logoColor=white" height="40" alt="NativeWind"/>
+  <img src="https://img.shields.io/badge/daisyUI-5A0EF8?style=for-the-badge&logo=daisyui&logoColor=white" height="40" alt="daisyUI"/>
+  <img src="https://img.shields.io/badge/Quasar-16B7FB?style=for-the-badge&logo=quasar&logoColor=black" height="40" alt="Quasar"/>
+  <img src="https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chart.js&logoColor=white" height="40" alt="Chart.js"/>
+</div>
+
+### Mobile
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=react,flutter,kotlin,swift" height="40" alt="mobile"/>
+  <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" height="40" alt="Expo"/>
+</div>
+
+### Databases
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=postgres,redis,mongodb,mysql,supabase,firebase" height="40" alt="databases"/>
+  <img src="https://img.shields.io/badge/Drizzle-C5F74F?style=for-the-badge&logo=drizzle&logoColor=black" height="40" alt="Drizzle"/>
+  <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white" height="40" alt="SQLAlchemy"/>
+  <img src="https://img.shields.io/badge/MongoDB%20Atlas-4ea94b?style=for-the-badge&logo=mongodb&logoColor=white" height="40" alt="MongoDB Atlas"/>
+</div>
+
+### Cloud & DevOps
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=aws,docker,cloudflare,githubactions,vercel" height="40" alt="cloud and devops"/>
+  <img src="https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white" height="40" alt="Railway"/>
+</div>
+
+### Payments & Business Integrations
+<div align="left">
   <img src="https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white" height="40" alt="Stripe"/>
   <img src="https://img.shields.io/badge/QuickBooks-2CA01C?style=for-the-badge&logo=quickbooks&logoColor=white" height="40" alt="QuickBooks"/>
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" height="40" alt="n8n"/>
 </div>
 
-### Frontend Development
+### AI-Assisted Development
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=svelte,react,nextjs,vue,nuxtjs,ts,js,html,css" height="40" alt="frontend stack"/>
-  <img src="https://img.shields.io/badge/SvelteKit-%23FF3E00.svg?style=for-the-badge&logo=svelte&logoColor=white" height="40" alt="sveltekit"/>
-</div>
-
-### UI Frameworks & Libraries
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=tailwind,bootstrap,qt" height="40" alt="ui frameworks"/>
-  <img src="https://img.shields.io/badge/NativeWind-38BDF8?style=for-the-badge&logo=tailwindcss&logoColor=white" height="40" alt="nativewind"/>
-  <img src="https://img.shields.io/badge/daisyUI-5A0EF8?style=for-the-badge&logo=daisyui&logoColor=white" height="40" alt="daisyui"/>
-  <img src="https://img.shields.io/badge/shadcn/ui-000000?style=for-the-badge&logo=shadcnui&logoColor=white" height="40" alt="shadcn/ui"/>
-  <img src="https://img.shields.io/badge/Quasar-16B7FB?style=for-the-badge&logo=quasar&logoColor=black" height="40" alt="quasar"/>
-  <img src="https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chart.js&logoColor=white" height="40" alt="chartjs"/>
-</div>
-
-### Mobile Development
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=react,flutter,kotlin,swift" height="40" alt="mobile development"/>
-  <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" height="40" alt="expo"/>
-</div>
-
-### Backend & Languages
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=ts,python,fastapi,nodejs,express,django,laravel,java,c,cs,dotnet" height="40" alt="backend stack"/>
-  <img src="https://img.shields.io/badge/CodeIgniter-%23EF4223.svg?style=for-the-badge&logo=codeIgniter&logoColor=white" height="40" alt="codeigniter"/>
-</div>
-
-### Databases & Cloud
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=postgres,redis,supabase,firebase,mongodb,mysql,aws,docker,cloudflare,githubactions,vercel" height="40" alt="databases and cloud"/>
-  <img src="https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white" height="40" alt="railway"/>
-  <img src="https://img.shields.io/badge/MongoDB%20Atlas-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white" height="40" alt="mongodb atlas"/>
-</div>
-
-### IoT & Hardware
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=arduino" height="40" alt="iot and hardware"/>
+  <img src="https://img.shields.io/badge/Claude%20Code-18181B?style=for-the-badge&logo=anthropic&logoColor=white" height="40" alt="Claude Code"/>
+  <img src="https://img.shields.io/badge/Codex-000000?style=for-the-badge&logo=openai&logoColor=white" height="40" alt="Codex"/>
+  <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" height="40" alt="Cursor"/>
 </div>
 
 ### Tools & Productivity
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=figma,ps,blender,postman,vite,vscode,npm,androidstudio" height="40" alt="tools"/>
-  <img src="https://img.shields.io/badge/Claude%20Code-18181B?style=for-the-badge&logo=anthropic&logoColor=white" height="40" alt="claude code"/>
-  <img src="https://img.shields.io/badge/Codex-000000?style=for-the-badge&logo=openai&logoColor=white" height="40" alt="codex"/>
-  <img src="https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white" height="40" alt="canva"/>
-  <img src="https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white" height="40" alt="notion"/>
+  <img src="https://skillicons.dev/icons?i=vscode,postman,vite,npm,figma,ps,blender,androidstudio,arduino" height="40" alt="tools"/>
+  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=Canva&logoColor=white" height="40" alt="Canva"/>
+  <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white" height="40" alt="Notion"/>
 </div>
 
 
